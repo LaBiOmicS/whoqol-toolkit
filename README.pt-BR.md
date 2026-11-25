@@ -43,7 +43,7 @@ documentada e aparece no rascunho de métodos ([instruments.md](skills/whoqol/re
 - [Saídas](#saídas)
 - [Limitações](#limitações)
 - [Desenvolvimento](#desenvolvimento)
-- [Citação](#citação)
+- [Como citar](#como-citar)
 - [Licença e autoria](#licença-e-autoria)
 
 ---
@@ -261,17 +261,22 @@ itens, versões linguísticas, notas sobre as fontes) e registre-o em `instrumen
 relatórios e o guia de pontuação decorrem dessa definição. Inclua um teste em `tests/test_reference_instruments.py`
 com as regras transcritas do manual e um respondente calculado à mão.
 
-## Citação
+## Como citar
+
+Se usar o `whoqol-toolkit` na sua pesquisa, cite-o assim:
 
 ```bibtex
-@software{menegidio_whoqol_toolkit_2026,
-  author  = {Menegidio, Fabiano Bezerra},
-  title   = {whoqol-toolkit: scoring, psychometrics and publication-grade statistics for WHOQOL questionnaires},
-  year    = {2026},
+@software{whoqol_toolkit,
+  author  = {{LaBiOmicS -- Laboratory of Bioinformatics and Omics Sciences, University of Mogi das Cruzes}},
+  title   = {{whoqol-toolkit}: scoring, psychometrics and publication-grade statistics for WHOQOL questionnaires},
   version = {0.3.0},
+  year    = {2026},
   url     = {https://github.com/LaBiOmicS/whoqol-toolkit}
 }
 ```
+
+Ajuste `version` para a versão que você usou. No GitHub, o botão **Cite this repository** dá a mesma referência em
+outros formatos (APA e BibTeX), a partir do [`CITATION.cff`](CITATION.cff).
 
 Cite também o instrumento e a versão linguística validada utilizada (veja [references.md](skills/whoqol/references/references.md)).
 

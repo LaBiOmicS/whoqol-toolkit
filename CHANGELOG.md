@@ -6,6 +6,10 @@ O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/) e 
 
 ## [Não lançado]
 
+### Documentação
+- Como citar: `CITATION.cff` (botão "Cite this repository" do GitHub), seção nos READMEs e no site, com BibTeX
+  em nome do LaBiOmicS.
+
 ### Adicionado
 - Análise de sensibilidade das regras de pontuação: onde o manual ou a sintaxe oficial são omissos ou divergem, os
   dados são repontuados com cada regra alternativa documentada (sintaxe da UFRGS, texto do manual, ausência de regra)

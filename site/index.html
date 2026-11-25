@@ -413,6 +413,9 @@ dl.spec dd { margin: 0; color: var(--ink-2); font-size: .93rem; }
 dl.spec dd ul { margin: 0; padding-left: 18px; }
 dl.spec dd li { margin: 2px 0; }
 @media (max-width: 640px) { dl.spec { grid-template-columns: 1fr; gap: 2px; } dl.spec dd { margin-bottom: 10px; } }
+.code.cite { max-width: none; }
+.code.cite pre { white-space: pre; overflow-x: auto; overflow-wrap: normal; }
+.cite-note { margin-top: 14px; font-size: .92rem; color: var(--ink-2); }
 </style>
 
 </head>
@@ -961,6 +964,23 @@ agy plugin enable whoqol-toolkit</pre></div>
       <div><h3 lang="pt">Dados de saúde</h3><h3 lang="en">Health data</h3><h3 lang="es">Datos de salud</h3><p lang="pt">Respostas a questionários são dados pessoais sensíveis (LGPD, GDPR). Mantenha-os locais e pseudonimizados.</p><p lang="en">Questionnaire answers are sensitive personal data (LGPD, GDPR). Keep them local and pseudonymised.</p><p lang="es">Las respuestas a cuestionarios son datos personales sensibles (LGPD, RGPD). Manténgalos en local y seudonimizados.</p></div>
       <div><h3 lang="pt">Cite o instrumento</h3><h3 lang="en">Cite the instrument</h3><h3 lang="es">Cite el instrumento</h3><p lang="pt">O uso do WHOQOL segue os termos da OMS. Cite o instrumento e a versão linguística validada aplicada.</p><p lang="en">WHOQOL use follows the WHO's terms. Cite the instrument and the validated language version administered.</p><p lang="es">El uso del WHOQOL sigue los términos de la OMS. Cite el instrumento y la versión lingüística validada aplicada.</p></div>
     </div>
+  </div>
+</section>
+<section id="citar" class="alt">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow"><span lang="pt">Como citar</span><span lang="en">How to cite</span><span lang="es">Cómo citar</span></div>
+      <h2 lang="pt">Usou na pesquisa? Cite o whoqol-toolkit.</h2><h2 lang="en">Used it in research? Cite whoqol-toolkit.</h2><h2 lang="es">¿Lo usó en su investigación? Cite whoqol-toolkit.</h2>
+      <p lang="pt">Ajuste <code>version</code> para a versão que você usou. No GitHub, o botão <a href="https://github.com/LaBiOmicS/whoqol-toolkit">Cite this repository</a> dá a mesma referência em APA e BibTeX.</p><p lang="en">Set <code>version</code> to the release you used. On GitHub, <a href="https://github.com/LaBiOmicS/whoqol-toolkit">Cite this repository</a> gives the same reference in APA and BibTeX.</p><p lang="es">Ajuste <code>version</code> a la versión que usó. En GitHub, el botón <a href="https://github.com/LaBiOmicS/whoqol-toolkit">Cite this repository</a> da la misma referencia en APA y BibTeX.</p>
+    </div>
+    <div class="code cite"><button class="copy" type="button">copy</button><pre>@software{whoqol_toolkit,
+  author  = {{LaBiOmicS -- Laboratory of Bioinformatics and Omics Sciences, University of Mogi das Cruzes}},
+  title   = {{whoqol-toolkit}: scoring, psychometrics and publication-grade statistics for WHOQOL questionnaires},
+  version = {0.3.0},
+  year    = {2026},
+  url     = {https://github.com/LaBiOmicS/whoqol-toolkit}
+}</pre></div>
+    <p class="cite-note" lang="pt">Cite também o instrumento e a versão linguística validada que você aplicou.</p><p class="cite-note" lang="en">Also cite the instrument and the validated language version you administered.</p><p class="cite-note" lang="es">Cite también el instrumento y la versión lingüística validada que aplicó.</p>
   </div>
 </section>
 </main>

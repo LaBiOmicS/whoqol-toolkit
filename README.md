@@ -262,15 +262,20 @@ transcribed from the manual and a respondent calculated by hand.
 
 ## Citation
 
+If you use `whoqol-toolkit` in your research, please cite it:
+
 ```bibtex
-@software{menegidio_whoqol_toolkit_2026,
-  author  = {Menegidio, Fabiano Bezerra},
-  title   = {whoqol-toolkit: scoring, psychometrics and publication-grade statistics for WHOQOL questionnaires},
-  year    = {2026},
+@software{whoqol_toolkit,
+  author  = {{LaBiOmicS -- Laboratory of Bioinformatics and Omics Sciences, University of Mogi das Cruzes}},
+  title   = {{whoqol-toolkit}: scoring, psychometrics and publication-grade statistics for WHOQOL questionnaires},
   version = {0.3.0},
+  year    = {2026},
   url     = {https://github.com/LaBiOmicS/whoqol-toolkit}
 }
 ```
+
+Set `version` to the release you used. On GitHub, **Cite this repository** gives the same reference in other formats
+(APA and BibTeX), from [`CITATION.cff`](CITATION.cff).
 
 Also cite the instrument and the validated language version you used (see [references.md](skills/whoqol/references/references.md)).
 
